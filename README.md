@@ -7,7 +7,10 @@
 Batch-generate engine-ready LOD chains with smart decimation, normal transfer, UV preservation, and one-click export for Unreal Engine, Unity, and Godot.
   
 ---
- 
+### v1.0.1
+- Added `bl_order` for correct N-panel ordering
+- Fixed handler persistence across scene reloads and undo operations
+  
 ## Installation
  
 1. Download `lod_architect.zip` from [Gumroad](https://colosyn.gumroad.com) / [Superhive](https://superhivemarket.com/creators/colosyn) / [Fab](https://www.fab.com/sellers/Colosyn)
@@ -139,6 +142,10 @@ Export all LOD groups in one operation.
 ---
  
 ## Changelog
+
+### v1.0.1
+- Added `bl_order` for correct N-panel ordering
+- Fixed handler persistence across scene reloads and undo operations
  
 ### v1.0.0 - Initial Release
 - Full LOD generation pipeline
